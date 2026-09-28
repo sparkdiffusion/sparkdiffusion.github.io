@@ -326,6 +326,17 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
             </svg>
             <span>Code</span>
           </a>
+          <a
+            class="nav-action"
+            href="https://huggingface.co/collections/alibabagroup/sparkdiffusion"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Hugging Face weights"
+            @click="menuOpen = false"
+          >
+            <span class="huggingface-icon" aria-hidden="true">🤗</span>
+            <span>Weights</span>
+          </a>
         </div>
       </nav>
 
